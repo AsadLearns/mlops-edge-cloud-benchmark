@@ -1,8 +1,8 @@
 # High-Performance Model Serialization & Edge vs. Cloud Benchmark
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-AsadLearns%2Fmlopsjuryyybystraightnoodles-blue?logo=github)](https://github.com/AsadLearns/mlopsjuryyybystraightnoodles)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-AsadLearns%2Fmlops-edge-cloud-benchmark-blue?logo=github)](https://github.com/AsadLearns/mlops-edge-cloud-benchmark)
 **Author:** Asad ([@AsadLearns](https://github.com/AsadLearns))  
-**Repository:** [https://github.com/AsadLearns/mlopsjuryyybystraightnoodles](https://github.com/AsadLearns/mlopsjuryyybystraightnoodles)
+**Repository:** [https://github.com/AsadLearns/mlops-edge-cloud-benchmark](https://github.com/AsadLearns/mlops-edge-cloud-benchmark)
 
 A production-grade MLOps college practical project demonstrating end-to-end model training, serialization into Pickle (`.pkl`), PyTorch (`.pt`), and ONNX (`.onnx`), and benchmarking across lightweight **Edge** (ONNX Runtime) and containerized **Cloud** (FastAPI + Docker) environments.
 
